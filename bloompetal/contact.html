@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulaire de contact</title>
+  <style>
+    /* 🌐 Style global */
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background-color: #f4f6f8;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    form {
+      background: #be22ae;
+      padding: 25px;
+      border-radius: 12px;
+      width: 90%;
+      max-width: 500px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: 600;
+      color: #34495e;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 6px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 15px;
+      transition: border-color 0.3s ease;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: #007BFF;
+      outline: none;
+    }
+
+    .checkbox {
+      display: flex;
+      align-items: center;
+      margin-top: 20px;
+      font-size: 14px;
+    }
+
+    .checkbox input {
+      width: auto;
+      margin-right: 10px;
+    }
+
+    button {
+      margin-top: 25px;
+      width: 100%;
+      padding: 12px;
+      background-color: #007BFF;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+
+    /* 📱 Responsive : petits écrans (téléphones) */
+    @media (max-width: 600px) {
+      form {
+        width: 95%;
+        padding: 20px;
+      }
+
+      input, select, textarea, button {
+        font-size: 14px;
+      }
+
+      h2 {
+        font-size: 20px;
+      }
+    }
+
+    /* 💻 Tablettes */
+    @media (min-width: 601px) and (max-width: 1024px) {
+      form {
+        width: 80%;
+        padding: 30px;
+      }
+
+      h2 {
+        font-size: 22px;
+      }
+    }
+
+    /* 🖥️ Grands écrans (ordinateurs) */
+    @media (min-width: 1025px) {
+      form {
+        width: 50%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <form>
+    <h2>Formulaire de contact</h2>
+
+    <label for="civilite">Civilité :</label>
+    <select id="civilite" name="civilite" required>
+      <option value="">-- Sélectionnez --</option>
+      <option value="madame">Madame</option>
+      <option value="monsieur">Monsieur</option>
+      <option value="autre">Autre</option>
+    </select>
+
+    <label for="nom">Nom :</label>
+    <input type="text" id="nom" name="nom" placeholder="Entrez votre nom" required>
+
+    <label for="prenom">Prénom :</label>
+    <input type="text" id="prenom" name="prenom" placeholder="Entrez votre prénom" required>
+
+    <label for="adresse">Adresse postale :</label>
+    <textarea id="adresse" name="adresse" placeholder="Entrez votre adresse" rows="3" required></textarea>
+
+    <div class="checkbox">
+      <input type="checkbox" id="confidentialite" name="confidentialite" required>
+      <label for="confidentialite">J'accepte la politique de confidentialité</label>
+    </div>
+
+    <button type="submit">Envoyer</button>
+  </form>
+
+</body>
+</html>

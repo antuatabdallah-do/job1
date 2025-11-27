@@ -1,0 +1,160 @@
+
+:root{
+  --bg: #e5b1b1; /* Couleur */
+  --card: #fff8f7;
+  --text: #3b3a39;
+  --muted: #6b675f;
+  --accent: #9bbf9a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Georgia', 'Times New Roman', serif;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 1000px;
+  margin: 28px auto;
+  padding: 20px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo {
+  font-family: 'Georgia', serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #5b3b3b;
+}
+
+.sub {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.hero {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-top: 18px;
+  background: var(--card);
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(112, 20, 20, 0.06);
+}
+
+.hero-left {
+  flex: 1;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 26px;
+  color: #5b3b3b;
+}
+
+.hero p {
+  margin: 10px 0 0;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.hero-photo {
+  width: 260px;
+  height: 160px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.team-section {
+  margin-top: 22px;
+}
+
+.team-section h2 {
+  color: #5b3b3b;
+  margin: 0 0 10px;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.member {
+  background: var(--card);
+  padding: 12px;
+  border-radius: 10px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  border: 1px solid rgba(0,0,0,0.04);
+}
+
+.member .thumb {
+  width: 72px;
+  height: 72px;
+  border-radius: 8px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.member img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.member h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #4a2f2f;
+}
+
+.member p {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.about {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+footer {
+  margin-top: 22px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+@media (max-width: 700px) {
+  .hero {
+    flex-direction: column;
+  }
+  .hero-photo {
+    width: 100%;
+    height: 200px;
+  }
+}

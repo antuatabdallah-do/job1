@@ -1,0 +1,26 @@
+@media screen and (min-width: 1680px) and (max-width: 1920px){
+    body{
+    background-color: #ffca4b;
+   
+}
+    
+}
+
+body {
+  background-color: #88c1d0;
+  margin: 0;           /* évite un blanc autour sur certains navigateurs */
+  min-height: 100vh;   /* couvre toute la hauteur de la fenêtre */
+}
+ @media screen and (min-width:1280px)and (max-width:1680px){
+    body{
+        background-color: #275fa0;
+        
+    }
+ }
+
+  @media screen and (min-width:1280px)and (max-width:1280px){
+    body{
+        background-color: #275fa0;
+        
+    }
+ }

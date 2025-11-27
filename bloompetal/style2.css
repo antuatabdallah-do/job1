@@ -1,0 +1,94 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background: #e5b1b1;
+    font-family: "monteserrat",sans-serif;
+    text-align: center;
+    
+
+}
+
+
+h2{
+  
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  font-size: 4em;
+  color: rgb(150, 9, 157);
+  text-align: center;
+  background-color:aliceblue;
+  padding: 150px;
+  background-image:url(image/sakura.webp);
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+
+}
+p{
+  color: blueviolet;
+  font-family: 'lobster', cursive;
+  font-size:  1em;
+  text-align: center;
+}
+.nav{
+ display: inline-block;
+ width: 90p;
+ background-color: rgb(83, 81, 81);
+ 
+
+ 
+}
+
+.nav-items{
+  display: inline-block;
+  vertical-align: middle;
+  text-align: center;
+  
+}
+.nav-search_el{
+  display:block;
+
+
+}
+ a {
+  text-decoration:none;
+  color: rgb(10, 10, 13);
+  font-weight: 600;
+  font-style: italic;
+}
+.presentation{
+  border: 1px solid black;
+  padding-left: 30px;  
+  padding-right: 50px;  
+  padding-bottom: 5px;
+  padding-top: 5px;
+}
+
+
+.list-flower{
+  display: flex;
+  justify-content:space-between;
+  height: 60;
+  
+}
+
+
+.carre{
+  float: right;
+  margin-left: 10px;
+  padding: 10px;
+  background: rgb(240, 239, 236);
+  border: 1px solid rgb(229, 216, 216);
+}
+
+.fleur-rose{
+  border: solid 1px black;
+}
+
+.fleurservices{
+display:flex;
+
+}
+.lowerservices{
+  display: flex;
+}
